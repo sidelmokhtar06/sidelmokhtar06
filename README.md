@@ -5,7 +5,7 @@
 
 # I build apps people learn with.
 
-Computer science student in Mauritania. I design and build full-stack web apps on my own, from the first screen to production: a BAC revision app that students use today, offline lessons for cheap phones, a live map of the machines we left on the Moon.
+Computer science student in Mauritania. I design and build full-stack web apps on my own, from the first screen to production: a BAC revision app that students use today, offline lessons for cheap phones, a 3D journey to the machines we left in space, an AI archivist whose claims are checked by code.
 
 **Open to internships and freelance work.**
 
@@ -35,15 +35,29 @@ I built and run it alone: React and TypeScript, an offline database in the brows
 <br><b>Inkcast</b>: whiteboard lessons saved as pen strokes and voice, about 2 MB instead of a 50 MB video, watched offline. Built alone for Ryze Hacks 2026. <a href="https://inkcast.xyz">Try it</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/sidelmokhtar06/still-out-there-nasa-hackathon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/still-out-there-dark.svg"><img src="assets/still-out-there-light.svg" width="100%" alt="Still Out There: a 3D journey that starts at Earth, lit as it is right now, with the title Still Out There. Ten machines are still out there. Nine stopped talking long ago. Let's call them."></picture></a>
+<a href="https://github.com/sidelmokhtar06/still-out-there-nasa-hackathon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/still-out-there-3d-dark.svg"><img src="assets/still-out-there-3d-light.svg" width="100%" alt="Still Out There, the 3D journey: the Eagle lander on the Moon's surface, with its story card: I am Eagle, the bottom half of Eagle. On 20 July 1969 I carried two astronauts down to the Sea of Tranquility."></picture></a>
 <br><b>Still Out There</b>: one 3D universe you scroll through, from Earth to the Moon, Mars and deep space, stopping at the ten machines we left behind, lit as they are right now. NASA Space Apps 2026, team entry. I designed and built the app.
 </td>
 </tr>
 </table>
 
-**Also:** [PROOF](https://github.com/sidelmokhtar06/PROOF), an investigation game that traces where a museum's number comes from and flags missing, duplicated or impossible records (Nuit de l'Info 2026).
+### AI and security
 
-**Tools:** TypeScript and JavaScript, React and Preact, Tailwind, Supabase and Postgres, Cloudflare, Playwright, Three.js, Python and Flask, offline-first PWAs.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/sidelmokhtar06/PROOF"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proof-dark.svg"><img src="assets/proof-light.svg" width="100%" alt="PROOF: the Museum of the Future 2046. The museum publishes 17 records, in this replay the room counts 20, which one to believe? An archive drawer opens, and Vera, the AI archivist, guides the investigation."></picture></a>
+<br><b>PROOF</b>: Vera, an AI archivist, checks museum records against her sources, but code has the last word. A quote only counts if it is really on a page she read, and her answers never change the numbers. Django, Gemini with OpenRouter as backup. Nuit de l'Info 2026.
+</td>
+<td width="50%" valign="top">
+<b>AI that can be checked.</b> When I use a model, it explains and searches, and code verifies what it claims.
+<br><br>
+<b>Security built in, not added later.</b> In SyncroBac, every database rule is tested on a throwaway Postgres before release: students only see their own data, and the admin needs two-factor. Outside my apps, I practise through CTFs.
+</td>
+</tr>
+</table>
+
+**Tools:** TypeScript and JavaScript, React and Preact, Tailwind, Supabase and Postgres, Cloudflare, Playwright, Three.js, Python, Django and Flask, LLM APIs (Gemini, OpenRouter), offline-first PWAs.
 
 <br>
 
