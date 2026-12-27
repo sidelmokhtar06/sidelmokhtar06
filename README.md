@@ -1,32 +1,53 @@
-## Hi there 👋
-# 💫 About Me:
-### Hey, I'm Cheikh Sidi Elmokhtar Mohamed 👋<br><br>I'm a computer science student specializing in Information Systems Development (DSI) focused on full-stack web development, data systems, AI, and cybersecurity. Passionate about building reliable software and exploring how systems work beneath the surface.<br><br>---<br><br>### 💻 Core Focus<br>* **Development:** Crafting responsive web applications and backend logic.<br>* **Data & AI:** Exploring machine learning and data-driven workflows.<br>* **Security:** Practicing ethical hacking and problem-solving through CTFs.<br><br>⚡ Fun fact
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/signature-dark.svg">
+  <img src="assets/signature-light.svg" width="100%" alt="Sidi Elmokhtar. A sunrise sweeps across the name like daylight crossing the Moon, over the landing sites of Eagle (1969) and Surveyor 3 (1967).">
+</picture>
 
-<!--
-**sidelmokhtar06/sidelmokhtar06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# I build apps people learn with.
 
-Here are some ideas to get you started:
-## 🌐 Socials:
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sidielmoktarmed@gmail.com) 
+Computer science student in Mauritania. I design and build full-stack web apps on my own, from the first screen to production: a BAC revision app that students use today, offline lessons for cheap phones, a live map of the machines we left on the Moon.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=sidelmokhtar06&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=sidelmokhtar06&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=sidelmokhtar06&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+**Open to internships and freelance work.**
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<a href="mailto:sidielmoktarmed@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img src="assets/btn-email-light.svg" height="36" alt="Email me"></picture></a>&nbsp;
+<a href="https://www.linkedin.com/in/cheikh-sidi-elmokhtar-amar-sid-ahmed-763883421"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" height="36" alt="LinkedIn"></picture></a>&nbsp;
+<a href="https://syncrobac.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-syncrobac-dark.svg"><img src="assets/btn-syncrobac-light.svg" height="36" alt="Open SyncroBac"></picture></a>
 
+<br>
 
-[![](https://komarev.com/ghpvc/?username=sidelmokhtar06&icon=0&color=0)](https://visitcount.itsvg.in)
+<a href="https://syncrobac.app">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/syncrobac-dark.svg">
+  <img src="assets/syncrobac-light.svg" width="100%" alt="SyncroBac: BAC revision for students in Mauritania, live in production. Three phone screens: the French welcome page, choosing your series (C Mathématiques or D Sciences naturelles), and the same welcome page in Arabic. Works offline. Used by nearly 100 students.">
+</picture>
+</a>
+
+**SyncroBac** helps Mauritanian BAC candidates revise: chapters weighted by coefficient, focus sessions, timed past papers, a score simulator and study groups. French and Arabic, works offline, free without an account. Nearly 100 students use it.
+I built and run it alone: React and TypeScript, an offline database in the browser, Supabase, Cloudflare, and browser tests that run on every pull request before it deploys.
+[Open SyncroBac](https://syncrobac.app)
+
+<br>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/sidelmokhtar06/inkcast"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/inkcast-card-dark.svg"><img src="assets/inkcast-card-light.svg" width="100%" alt="Inkcast on phones: the lesson library, and a whiteboard lesson playing with its voice track."></picture></a>
+<br><b>Inkcast</b>: whiteboard lessons saved as pen strokes and voice, about 2 MB instead of a 50 MB video, watched offline. Built alone for Ryze Hacks 2026. <a href="https://inkcast.xyz">Try it</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/sidelmokhtar06/still-out-there"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/still-out-there-dark.svg"><img src="assets/still-out-there-light.svg" width="100%" alt="Still Out There: a live map of the Moon showing where Surveyor 3, Eagle, the Lunar Roving Vehicle and the laser retroreflector are today, with the headline Four machines. One still has a job."></picture></a>
+<br><b>Still Out There</b>: ten machines we left in space tell their own stories, lit as they are right now. NASA Space Apps 2026, team entry. I designed and built the app.
+</td>
+</tr>
+</table>
+
+**Also:** [PROOF](https://github.com/sidelmokhtar06/PROOF), an investigation game that traces where a museum's number comes from and flags missing, duplicated or impossible records (Nuit de l'Info 2026).
+
+**Tools:** TypeScript and JavaScript, React and Preact, Tailwind, Supabase and Postgres, Cloudflare, Playwright, Three.js, Python and Flask, offline-first PWAs.
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/graph-dark.svg">
+  <img src="assets/graph-light.svg" width="100%" alt="SIDI ELMOKHTAR, written with my contribution graph">
+</picture>
