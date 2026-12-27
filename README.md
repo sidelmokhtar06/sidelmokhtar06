@@ -35,8 +35,8 @@ I built and run it alone: React and TypeScript, an offline database in the brows
 <br><b>Inkcast</b>: whiteboard lessons saved as pen strokes and voice, about 2 MB instead of a 50 MB video, watched offline. Built alone for Ryze Hacks 2026. <a href="https://inkcast.xyz">Try it</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/sidelmokhtar06/still-out-there-nasa-hackathon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/still-out-there-3d-dark.svg"><img src="assets/still-out-there-3d-light.svg" width="100%" alt="Still Out There, the 3D journey: the Eagle lander on the Moon's surface, with its story card: I am Eagle, the bottom half of Eagle. On 20 July 1969 I carried two astronauts down to the Sea of Tranquility."></picture></a>
-<br><b>Still Out There</b>: one 3D universe you scroll through, from Earth to the Moon, Mars and deep space, stopping at the ten machines we left behind, lit as they are right now. NASA Space Apps 2026, team entry. I designed and built the app.
+<a href="https://github.com/sidelmokhtar06/still-out-there-nasa-hackathon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/still-out-there-nominee-dark.svg"><img src="assets/still-out-there-nominee-light.svg" width="100%" alt="Still Out There, the 3D journey: the Eagle lander on the Moon's surface, with its story card: I am Eagle, the bottom half of Eagle. On 20 July 1969 I carried two astronauts down to the Sea of Tranquility."></picture></a>
+<br><b>Still Out There</b>: one 3D universe you scroll through, from Earth to the Moon, Mars and deep space, stopping at the ten machines we left behind, lit as they are right now. NASA Space Apps 2026: top 2 at the Casablanca local event, now a global nominee. Team entry, I designed and built the app.
 </td>
 </tr>
 </table>
